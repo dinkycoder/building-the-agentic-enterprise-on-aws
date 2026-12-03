@@ -1,0 +1,27 @@
+# Fails the push if any plan PDF has a checklist box that cannot be ticked with a click.
+name: Plan PDF checkboxes
+
+on:
+  push:
+    paths:
+      - "docs/**/*.pdf"
+      - "tools/pdf/**"
+      - ".github/workflows/plan-pdf.yml"
+  pull_request:
+    paths:
+      - "docs/**/*.pdf"
+      - "tools/pdf/**"
+      - ".github/workflows/plan-pdf.yml"
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r tools/pdf/requirements.txt
+      - name: Click every checkbox through PDFium
+        run: python -I tools/pdf/checkboxes.py verify docs/plan/*.pdf
