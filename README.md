@@ -28,5 +28,5 @@ The plan for all thirteen labs is in [`docs/plan/lab-plan.pdf`](docs/plan/lab-pl
 | Lab | Chapter | State |
 | --- | --- | --- |
 | Plan | All | Drafted 2026-12-03; Lab 0 rewritten for the live organization |
-| 0 | Preface, 1 | Planned; waits on the account quota increase to 15 |
+| 0 | Preface, 1 | Planned; fits the current 10-account limit, with the quota increase to 15 pending |
 | 1 to 12 | 2 to 13 | Not started |
