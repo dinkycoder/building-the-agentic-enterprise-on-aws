@@ -1,0 +1,25 @@
+# Text typed from the book stays local (ground rule 4)
+book-local/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+crash.log
+.terraform.lock.hcl.bak
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets and local config
+.env
+.env.*
+*.pem
+
+# OS
+.DS_Store
+Thumbs.db
